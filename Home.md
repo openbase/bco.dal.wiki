@@ -13,12 +13,12 @@
 
 ### About RSB
 * Project Page 
-** https://code.cor-lab.org/projects/rsb
+    * https://code.cor-lab.org/projects/rsb
 * Documentation Page
-** http://docs.cor-lab.de//rsb-manual/trunk/html/index.html
+    * http://docs.cor-lab.de//rsb-manual/trunk/html/index.html
 
 ### About openHAB
 * Info Page 
-** http://www.openhab.org/
+    * http://www.openhab.org/
 * Wiki
-** https://github.com/openhab/openhab/wiki
+    * https://github.com/openhab/openhab/wiki
