@@ -10,15 +10,3 @@
     <version>[1.1,1.2-SNAPSHOT)</version>
 </dependency>
 ```
-
-### About RSB
-* Project Page 
-    * https://code.cor-lab.org/projects/rsb
-* Documentation Page
-    * http://docs.cor-lab.de//rsb-manual/trunk/html/index.html
-
-### About openHAB
-* Info Page 
-    * http://www.openhab.org/
-* Wiki
-    * https://github.com/openhab/openhab/wiki
