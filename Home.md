@@ -7,6 +7,6 @@
 <dependency>
     <groupId>org.openbase.bco</groupId>
     <artifactId>dal.remote</artifactId>
-    <version>[1.2,1.3-SNAPSHOT)</version>
+    <version>[1.3,1.4-SNAPSHOT)</version>
 </dependency>
 ```
