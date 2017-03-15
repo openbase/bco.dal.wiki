@@ -10,3 +10,7 @@
     <version>[1.3,1.4-SNAPSHOT)</version>
 </dependency>
 ```
+
+### Java Code HowTos
+
+* [How to activate a scene](https://github.com/openbase/bco.dal/blob/master/example/src/main/java/org/openbase/bco/dal/example/HowToActivateAScene.java)
