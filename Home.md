@@ -11,7 +11,7 @@
 </dependency>
 ```
 
-### Java Code HowTos
+### Java Code Examples
 
 * [How to activate a scene](https://github.com/openbase/bco.dal/blob/master/example/src/main/java/org/openbase/bco/dal/example/HowToActivateAScene.java)
 * [How to control a colorable light](https://github.com/openbase/bco.dal/blob/master/example/src/main/java/org/openbase/bco/dal/example/HowToControlAColorableLightUnit.java)
