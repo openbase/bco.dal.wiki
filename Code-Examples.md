@@ -1,5 +1,3 @@
-# Code Examples
-
 ## Java DAL Remote
 
 For running any java examples you only need to include the dal remote dependency in your maven or gradle project description (see above).
