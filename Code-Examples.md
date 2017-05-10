@@ -1,7 +1,6 @@
 ## Java DAL Remote
 
 For running any java examples you only need to include the dal remote dependency in your maven or gradle project description (see above).
-```
 
 ### How to activate a scene
 * [Complete Code Example](https://github.com/openbase/bco.dal/blob/master/example/src/main/java/org/openbase/bco/dal/example/HowToActivateASceneViaDAL.java)
